@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Ijebu Forum Abuja Community App",
+  "description": "Integrated community management platform for Ijebu indigenes in Abuja, featuring membership, attendance, finance, and voting systems.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
